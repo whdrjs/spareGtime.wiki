@@ -6,38 +6,14 @@
 * Reflect user's priority(likes price, review grade, distance ) to select the store.
       
 ***
-> **Intro**
-*When you start this application, You will see screen like picture 0
-![My Unicorn](gcfriend/UI 0.png)
+# **# _Intro_**
+*When you start this application, You will see screen like this.
+![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI%200.png)
 
-***
-# **# _Technology_**
-
-## * Socket Programming
-  - Make chatting room. 
-
-    - Add a constraint. 
-      ex) If less than 4 users are accepted, the chat room will be deleted.
-
-## * GUI 
-  - Create an interface through the JAVA GUI.
-    - Make Chatting room, Event notification window, Content.
-
-## * Database
-  - Use the database to store 
-     - member information 
-     - content
-     - event service
-
-## * Server
-   - We will make server by using JAVA.
-   - Administrator server control chatting room. 
-   - The server managing the event notifies the users of the event.
-   - Tells the user top5 according to priority.
-
-
-
+## * Sign Up
+*If you visit first, You have to sign up this application.
+*when you click the sign up button, program moved next page
+![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI%200.1.png)
 ***
 
-**Time Line** 
 
