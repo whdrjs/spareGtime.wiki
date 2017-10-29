@@ -1,9 +1,3 @@
-> **# _MAIN GOAL_**
-
-* Help Gachon Univ students to make good use of spare time!
-* 그림
-
-***
 > **MAIN GOAL**
 
 * Help Gachon Univ students to make good use of spare time!
@@ -39,7 +33,6 @@ event maker, member manager / protector
 Git manager, PPT maker
 
 월요일 수정
-
 
 ***
 # **# _Technology_**
