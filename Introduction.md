@@ -41,3 +41,7 @@ Git manager, PPT maker
 ## * Database
   - Use the database to store member information and content.
 
+***
+
+> #**Time Line**# 
+![](https://github.com/whdrjs/gcfriend/blob/master/TimeLine_1.png?raw=true)
