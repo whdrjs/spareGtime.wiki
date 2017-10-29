@@ -43,6 +43,6 @@ Git manager, PPT maker
 
 ***
 
-> #**Time Line** 
+**Time Line** 
 
 ![](https://github.com/whdrjs/gcfriend/blob/master/TimeLine_1.png?raw=true)
