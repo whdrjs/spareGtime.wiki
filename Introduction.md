@@ -4,8 +4,19 @@
 * 그림
 
 ***
-> **# _KEY FEATURE_**
+> **MAIN GOAL**
 
+* Help Gachon Univ students to make good use of spare time!
+* 그림
+
+***
+> **KEY FEATURES(ADVANTAGES)**
+      
+* Provide information about activities like singing room, billiard room, cafe ,etc,
+  surrounded by Gachon university in spare time. 
+* Matching peoples who have same preference to activities and same spare time , so they spend spare time to together.
+* Reflect user's priority(likes price, review grade, distance ) to select the store.
+      
 ***
 > **MEMBER INFORMATION**
 
