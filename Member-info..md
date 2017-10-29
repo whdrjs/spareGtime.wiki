@@ -5,3 +5,12 @@ Name : Lee Ye Ji
 Name : Son Min Wook
 
 Name : Son Seng Beom
+
+
+***
+3-min proposal /10-min proposal
+GUI builder, Server builder, Client builder
+Database Maker, Manager
+member manager / protector
+Git manager, PPT maker
+
