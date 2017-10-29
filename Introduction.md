@@ -12,8 +12,6 @@
 
 * Name : Son Seng Beom
 
-
-***
 3-min proposal /10-min proposal
 
 GUI builder, Server builder, Client builder (2)
