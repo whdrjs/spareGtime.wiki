@@ -1,10 +1,16 @@
-> **# _MAIN GOAL_**
+> **MAIN GOAL**
 
 * Help Gachon Univ students to make good use of spare time!
 * 그림
 
 ***
-> **# _KEY FEATURE_**
+> **KEY FEATURES(ADVANTAGES)**
+
+* Provide information about activities like singing room, billiard room, cafe ,etc,
+ surrounded by Gachon university.
+in spare time , 
+* matching the friends that 
+*
 
 ***
 > **MEMBER INFORMATION**
