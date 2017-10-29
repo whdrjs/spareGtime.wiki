@@ -44,9 +44,10 @@ Git manager, PPT maker
     - Make Chatting room, Event notification window, Content.
 
 ## * Database
-  - Use the database to store - member information 
-                              - content
-                              - event service
+  - Use the database to store 
+     - member information 
+     - content
+     - event service
 
 ## * Server
    - We will make server by using JAVA.
