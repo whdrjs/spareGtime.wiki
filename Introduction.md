@@ -65,12 +65,12 @@ Git manager, PPT maker
      - content
      - event service
   - Interacting with java and Mysql to store information
-
+  - Use the priority queue to show the Top5 to the user according to priority
 ## * Manager
    - Create a special account to make it manageable
    - Manager can control chatting room. 
    - Managing the event notifies the users of the event.
-   - Tells the user top5 according to priority.
+   - Create an if statement in the settings to upload events or change the chat window so the operator can make changes
 
 
 
