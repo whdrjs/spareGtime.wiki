@@ -1,6 +1,7 @@
 > **# _MAIN GOAL_**
 
 * Help Gachon Univ students to make good use of spare time!
+* 그림
 
 ***
 > **# _KEY FEATURE_**
