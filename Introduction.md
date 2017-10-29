@@ -19,3 +19,7 @@ Database Maker, Manager
 event maker, member manager / protector
 
 Git manager, PPT maker
+
+월요일 수정
+
+***
