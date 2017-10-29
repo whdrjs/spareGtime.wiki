@@ -32,7 +32,7 @@ Git manager, PPT maker
   - Socket allows users to connect to each other.
   - Make chatting room. 
 
-    -Add a constraint.
+    - Add a constraint.
 
 ## * GUI 
   - Create an interface through the JAVA GUI.
