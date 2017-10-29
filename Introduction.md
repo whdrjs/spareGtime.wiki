@@ -1,7 +1,11 @@
-> #MAIN GOAL 
+> **# _MAIN GOAL_**
 
-*
+* Help Gachon Univ students to make good use of spare time!
 
+***
+> **# _KEY FEATURE_**
+
+***
 > **MEMBER INFORMATION**
 
 * Name : Kim Jong Keon
