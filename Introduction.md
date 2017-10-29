@@ -1,4 +1,8 @@
-> **MEMBER INFO**
+> **MAIN GOAL **
+
+*
+
+> **MEMBER INFORMATION**
 
 * Name : Kim Jong Keon
 
