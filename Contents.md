@@ -8,7 +8,7 @@
 ***
 > **Intro**
 *When you start this application, You will see screen like picture 0
-![](https://raw.githubusercontent.com/whdrjs/gcfriend/UI 0.png)
+![](gcfriend/UI 0.png)
 
 ***
 # **# _Technology_**
