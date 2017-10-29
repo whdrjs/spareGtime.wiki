@@ -1,16 +1,10 @@
-> **MAIN GOAL**
+> **# _MAIN GOAL_**
 
 * Help Gachon Univ students to make good use of spare time!
 * 그림
 
 ***
-> **KEY FEATURES(ADVANTAGES)**
-
-* Provide information about activities like singing room, billiard room, cafe ,etc,
- surrounded by Gachon university.
-in spare time , 
-* matching the friends that 
-*
+> **# _KEY FEATURE_**
 
 ***
 > **MEMBER INFORMATION**
@@ -40,16 +34,27 @@ Git manager, PPT maker
 # **# _Technology_**
 
 ## * Socket Programming
-  - Socket allows users to connect to each other.
   - Make chatting room. 
 
-    - Add a constraint.
+    - Add a constraint. 
+      ex) If less than 4 users are accepted, the chat room will be deleted.
 
 ## * GUI 
   - Create an interface through the JAVA GUI.
+    - Make Chatting room, Event notification window, Content.
 
 ## * Database
-  - Use the database to store member information and content.
+  - Use the database to store - member information 
+                              - content
+                              - event service
+
+## * Server
+   - We will make server by using JAVA.
+   - Administrator server control chatting room. 
+   - The server managing the event notifies the users of the event.
+   - Tells the user top5 according to priority.
+
+
 
 ***
 
