@@ -36,23 +36,37 @@ Git manager, PPT maker
 ***
 # **# _Technology_**
 
-## * Socket Programming
-  - Make chatting room. 
-
-    - Add a constraint. 
-      ex) If less than 4 users are accepted, the chat room will be deleted.
-
+## * Chatting Room
+   - Server perspective
+     - The server first calls socket () to open a socket to accept chat participants.
+     - Add a constraint. 
+       ex) If less than 4 users are accepted, the chat room will be deleted.
+     - When a random client makes a request to participate in a chat, it adds it to the chat participation list, and 
+       performs a function of broadcasting to clients participating in the chat.
+     - Print characters received from the user
+   - Client perspective
+     - create ID
+     - Create a client socket
+     - Connect to the specified address
+     - Send the message to SERVER using OutputStream
+     - Force termination
 ## * GUI 
   - Create an interface through the JAVA GUI.
     - Make Chatting room, Event notification window, Content.
+  - How to implement 
+    1. Finding the Principal to Generate the Event
+    2. Select the event type that corresponds to the event subject
+    3. Register the event
+    4. Implement a handler to handle the event
 
 ## * Database
   - Use the database to store 
      - member information 
      - content
      - event service
+  - Interacting with java and Mysql to store information
 
-## * Server
+## * Control Server
    - We will make server by using JAVA.
    - Administrator server control chatting room. 
    - The server managing the event notifies the users of the event.
