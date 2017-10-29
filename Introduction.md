@@ -1,6 +1,7 @@
 > **MAIN GOAL**
 
 * Help Gachon Univ students to make good use of spare time together!
+*그림이 왜 안들어 가냐아ㅏㅏ
 ![](https://raw.githubusercontent.com/whdrjs/gcfriend/4e2d1eb949dc4b2a100780089828e279a0dd9d5d/activity_sparetime.png)
 
 ***
