@@ -8,7 +8,7 @@
 ***
 > **Intro**
 *When you start this application, You will see screen like picture 0
-![](gcfriend/UI 0.png)
+![My Unicorn](gcfriend/UI 0.png)
 
 ***
 # **# _Technology_**
