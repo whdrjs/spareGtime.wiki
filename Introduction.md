@@ -54,10 +54,10 @@ Git manager, PPT maker
   - Create an interface through the JAVA GUI.
     - Make Chatting room, Event notification window, Content.
   - How to implement 
-    1. Finding the Principal to Generate the Event
-    2. Select the event type that corresponds to the event subject
-    3. Register the event
-    4. Implement a handler to handle the event
+    - Finding the Principal to Generate the Event
+    - Select the event type that corresponds to the event subject
+    - Register the event
+    - Implement a handler to handle the event
 
 ## * Database
   - Use the database to store 
