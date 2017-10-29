@@ -66,10 +66,10 @@ Git manager, PPT maker
      - event service
   - Interacting with java and Mysql to store information
 
-## * Control Server
+## * Manager
    - Create a special account to make it manageable
-   - Administrator server control chatting room. 
-   - The server managing the event notifies the users of the event.
+   - Manager can control chatting room. 
+   - Managing the event notifies the users of the event.
    - Tells the user top5 according to priority.
 
 
