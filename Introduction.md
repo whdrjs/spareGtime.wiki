@@ -44,4 +44,4 @@ Git manager, PPT maker
 
 **Time Line** 
 
-![](https://github.com/whdrjs/gcfriend/blob/master/TimeLine_1.png?raw=true)
+![](https://raw.githubusercontent.com/whdrjs/gcfriend/4e2d1eb949dc4b2a100780089828e279a0dd9d5d/TimeLine_1.png)
