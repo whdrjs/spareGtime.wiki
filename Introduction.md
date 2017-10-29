@@ -1,7 +1,6 @@
 > **MAIN GOAL**
 
-* Help Gachon Univ students to make good use of spare time!
-* 그림
+* Help Gachon Univ students to make good use of spare time together!
 
 ***
 > **KEY FEATURES(ADVANTAGES)**
