@@ -29,7 +29,7 @@
 
   e-mail : desepticon@naver.com
 
-  Back-end : DataBase - Direct database strcture
+  Back-end : DataBase - Direct database structure
 
 * Name : Son Seng Beom
   
