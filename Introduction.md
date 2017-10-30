@@ -15,12 +15,17 @@
 
 * Name : Kim Jong Keon
 
+  e-mail : jkeon72@gmail.com
 * Name : Lee Ye Ji
 
+  e-mail : yejile717@gmail.com
 * Name : Son Min Wook
 
-* Name : Son Seng Beom
+  e-mail : desepticon@naver.com
 
+* Name : Son Seng Beom
+  
+  e-mail : asdfghjkkl11@naver.com
 3-min proposal /10-min proposal
 
 GUI builder, Server builder, Client builder (2)
