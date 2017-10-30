@@ -17,29 +17,26 @@
 
   e-mail : jkeon72@gmail.com
   
-  front-end : Event
-
-  10-min proposal presenter
+  front-end : Event - Set client event
 
 * Name : Lee Ye Ji
 
   e-mail : yejile717@gmail.com
 
-  front-end : UI
+  front-end : GUI -Make GUI 
 
 * Name : Son Min Wook
 
   e-mail : desepticon@naver.com
 
-  Back-end : DataBase
+  Back-end : DataBase - Direct database strcture
 
 * Name : Son Seng Beom
   
   e-mail : asdfghjkkl11@naver.com
 
-  Back-end : Server
+  Back-end : Server - Connect open API & Give service 
 
-  3-min proposal presenter
 
 ***
 # **# _Technology_**
