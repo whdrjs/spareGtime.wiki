@@ -26,17 +26,6 @@
 * Name : Son Seng Beom
   
   e-mail : asdfghjkkl11@naver.com
-3-min proposal /10-min proposal
-
-GUI builder, Server builder, Client builder (2)
-
-Database Maker, Manager
-
-event maker, member manager / protector
-
-Git manager, PPT maker
-
-월요일 수정
 
 ***
 # **# _Technology_**
