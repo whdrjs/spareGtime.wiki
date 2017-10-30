@@ -78,4 +78,4 @@ Git manager, PPT maker
 
 **Time Line** 
 
-![](https://raw.githubusercontent.com/whdrjs/gcfriend/4e2d1eb949dc4b2a100780089828e279a0dd9d5d/TimeLine_1.png)
+![](https://raw.githubusercontent.com/whdrjs/gcfriend/309e0557400e4f3a5096d36bfc9d6c1fbd6b63a6/TimeLine_1.png)
