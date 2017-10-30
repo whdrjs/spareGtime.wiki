@@ -16,16 +16,26 @@
 * Name : Kim Jong Keon
 
   e-mail : jkeon72@gmail.com
+  
+  front-end : Event
+
 * Name : Lee Ye Ji
 
   e-mail : yejile717@gmail.com
+
+  front-end : UI
+
 * Name : Son Min Wook
 
   e-mail : desepticon@naver.com
 
+  Back-end : DataBase
+
 * Name : Son Seng Beom
   
   e-mail : asdfghjkkl11@naver.com
+
+  Back-end : Server
 
 ***
 # **# _Technology_**
