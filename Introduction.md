@@ -19,6 +19,8 @@
   
   front-end : Event
 
+  10-min proposal presenter
+
 * Name : Lee Ye Ji
 
   e-mail : yejile717@gmail.com
@@ -36,6 +38,8 @@
   e-mail : asdfghjkkl11@naver.com
 
   Back-end : Server
+
+  3-min proposal presenter
 
 ***
 # **# _Technology_**
