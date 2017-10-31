@@ -1,46 +1,47 @@
-## # MAIN GOAL
+##  MAIN GOAL
     
-   ##  Help Gachon Univ students to make good use of spare time together!
+   ##  Help Gachon students to make good use of spare time!
+
 ![](https://github.com/whdrjs/gcfriend/blob/master/activity_sparetime.png)
 ***
-# KEY FEATURES(ADVANTAGES)
+##  KEY FEATURES(ADVANTAGES)
          
-    * Provide information about activities like singing room, billiard room, cafe ,etc,
+    - Provide information about activities like singing room, billiard room, cafe ,etc,
       surrounded by Gachon university in spare time. 
     * Matching peoples who have same preference to activities and same spare time , 
       so they spend spare time to together.
     * Reflect user's priority(likes price, review grade, distance ) to select the store.
       
 ***
-# MEMBER INFORMATION
+##  MEMBER INFORMATION
 
-    - Name : Kim Jong Keon
+### Kim Jong Keon
 
     e-mail : jkeon72@gmail.com
   
     front-end : Event - Set client event
 
-    - Name : Lee Ye Ji
+### Lee Yae Ji
 
     e-mail : yejile717@gmail.com
 
     front-end : GUI -Make GUI 
 
-    - Name : Son Min Wook
+### Son Min Wook
 
     e-mail : desepticon@naver.com
 
     Back-end : DataBase - Direct database structure
 
-    - Name : Son Seng Beom
-  
+### Son Seng Beom
+ 
     e-mail : asdfghjkkl11@naver.com
 
     Back-end : Server - Connect open API & Give service 
 
 
 ***
-> **TECHNOLOGY**
+## TECHNOLOGY
 
     * Chatting Room
       -Server perspective :
@@ -83,7 +84,7 @@
 
 ***
 
-> **TIMELINE**
+## TIMELINE
 
 ![](https://raw.githubusercontent.com/whdrjs/gcfriend/309e0557400e4f3a5096d36bfc9d6c1fbd6b63a6/TimeLine_1.png)
 
