@@ -1,4 +1,4 @@
-# Welcome our spare Gtime wifi! 
+# Welcome our spare Gtime wiki! 
 
 ***
 
