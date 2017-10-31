@@ -19,7 +19,7 @@
 
     e-mail : jkeon72@gmail.com
   
-    front-end : Event - Set client event
+    front-end : Event - Set client event 
 
 ### Lee Yae Ji
 
