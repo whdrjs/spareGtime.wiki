@@ -1,4 +1,4 @@
-# How to spand spare time in gachon
+# Welcome our spare Gtime wifi! 
 
 ***
 
