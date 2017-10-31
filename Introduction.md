@@ -1,10 +1,10 @@
 > **MAIN GOAL**
-
+    
 *****Help Gachon Univ students to make good use of spare time together!****
 ![](https://github.com/whdrjs/gcfriend/blob/master/activity_sparetime.png)
 ***
 > **KEY FEATURES(ADVANTAGES)**
-      
+         
 * Provide information about activities like singing room, billiard room, cafe ,etc,
   surrounded by Gachon university in spare time. 
 * Matching peoples who have same preference to activities and same spare time , so they spend spare time to together.
