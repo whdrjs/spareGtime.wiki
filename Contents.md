@@ -70,21 +70,20 @@
 
     User can select one of stores and see information (location, review rank) 
 
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.1.1.1.1.1.png)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/act4.jpg?raw=true)
 
     If user clicks find mate button, go to find mate page.
 
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.1.1.1.1.1.1.png)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/find.jpg?raw=true)
 
     User can enter spare time and contents he want to do.
 
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.1.1.1.1.1.1.1.png)
-
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.1.1.1.1.1.1.2.png)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/spareTime.jpg?raw=true)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/spareTime2.jpg?raw=true)
 
     Then application find chatting room matched user's each conditions.
 
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.1.1.1.1.1.1.3.png)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/finding.jpg?raw=true)
 
     and go to matching room selected by condition.
 
@@ -109,12 +108,12 @@
 #  _fuction3)Event_
     Show pop up the information that user first seen after log in.
 
-   ![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.3.png)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/event.jpg?raw=true)
 ***
-#  _fuction4)Imformation_
+#  _fuction4)Information_
     Show the information of this application. (version, makers, system informaion ...)
 
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.4.png)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/information.jpg?raw=true)
 
 ***
 #  _fuction5)Quit_
