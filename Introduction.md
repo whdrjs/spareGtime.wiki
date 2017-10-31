@@ -1,8 +1,6 @@
 > **MAIN GOAL**
     
-    **Help Gachon Univ students to make good use of spare time together!**
-***
-
+   ##  Help Gachon Univ students to make good use of spare time together!
 ![](https://github.com/whdrjs/gcfriend/blob/master/activity_sparetime.png)
 ***
 > **KEY FEATURES(ADVANTAGES)**
@@ -42,23 +40,25 @@
 
 
 ***
-> **Technology**
+> **TECHNOLOGY**
 
     * Chatting Room
       -Server perspective :
       The server first calls socket () to open a socket to accept chat participants.
       Add a constraint. 
       ex) If less than 4 users are accepted, the chat room will be deleted.
-      When a random client makes a request to participate in a chat, it adds it to the chat participation list, and 
+      When a random client makes a request to participate in a chat, adds it to the chat participation list, and 
       performs a function of broadcasting to clients participating in the chat.
-      Print characters received from the user
+      Print characters received from the user.
+
      -Client perspective
      - create ID
      - Create a client socket
      - Connect to the specified address
      - Send the message to SERVER using OutputStream
      - Force termination
-  * GUI 
+
+    * GUI 
     - Create an interface through the JAVA GUI.
       - Make Chatting room, Event notification window, Content.
     - How to implement 
@@ -67,14 +67,15 @@
      - Register the event
      - Implement a handler to handle the event
 
-  * Database
+    * Database
     - Use the database to store 
      - member information 
      - content
      - event service
     - Interacting with java and Mysql to store information
     - Use the priority queue to show the Top5 to the user according to priority
-  * Manager
+
+    * Manager
     - Create a special account to make it manageable
     - Manager can control chatting room. 
     - Managing the event notifies the users of the event.
@@ -82,7 +83,8 @@
 
 ***
 
-**Time Line** 
+> **TIMELINE**
 
 ![](https://raw.githubusercontent.com/whdrjs/gcfriend/309e0557400e4f3a5096d36bfc9d6c1fbd6b63a6/TimeLine_1.png)
+
 ***
