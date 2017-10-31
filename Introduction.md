@@ -1,6 +1,8 @@
 > **MAIN GOAL**
     
-    Help Gachon Univ students to make good use of spare time together!****
+    **Help Gachon Univ students to make good use of spare time together!**
+***
+
 ![](https://github.com/whdrjs/gcfriend/blob/master/activity_sparetime.png)
 ***
 > **KEY FEATURES(ADVANTAGES)**
@@ -40,9 +42,9 @@
 
 
 ***
-# **Technology**
+> **Technology**
 
-## * Chatting Room
+  * Chatting Room
    - Server perspective
      - The server first calls socket () to open a socket to accept chat participants.
      - Add a constraint. 
@@ -56,7 +58,7 @@
      - Connect to the specified address
      - Send the message to SERVER using OutputStream
      - Force termination
-## * GUI 
+  * GUI 
     - Create an interface through the JAVA GUI.
       - Make Chatting room, Event notification window, Content.
     - How to implement 
@@ -65,23 +67,22 @@
      - Register the event
      - Implement a handler to handle the event
 
-## * Database
+  * Database
     - Use the database to store 
      - member information 
      - content
      - event service
     - Interacting with java and Mysql to store information
     - Use the priority queue to show the Top5 to the user according to priority
-## * Manager
+  * Manager
     - Create a special account to make it manageable
     - Manager can control chatting room. 
     - Managing the event notifies the users of the event.
     - Create an if statement in the settings to upload events or change the chat window so the operator can make changes
-
-
 
 ***
 
 **Time Line** 
 
 ![](https://raw.githubusercontent.com/whdrjs/gcfriend/309e0557400e4f3a5096d36bfc9d6c1fbd6b63a6/TimeLine_1.png)
+***
