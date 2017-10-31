@@ -5,25 +5,25 @@
 ***
 > **KEY FEATURES(ADVANTAGES)**
          
-* Provide information about activities like singing room, billiard room, cafe ,etc,
-  surrounded by Gachon university in spare time. 
-* Matching peoples who have same preference to activities and same spare time , so they spend spare time to together.
-* Reflect user's priority(likes price, review grade, distance ) to select the store.
+    * Provide information about activities like singing room, billiard room, cafe ,etc,
+      surrounded by Gachon university in spare time. 
+    * Matching peoples who have same preference to activities and same spare time , so they spend spare time to together.
+    * Reflect user's priority(likes price, review grade, distance ) to select the store.
       
 ***
 > **MEMBER INFORMATION**
 
-* Name : Kim Jong Keon
+    * Name : Kim Jong Keon
 
-  e-mail : jkeon72@gmail.com
+    e-mail : jkeon72@gmail.com
   
-  front-end : Event - Set client event
+    front-end : Event - Set client event
 
-* Name : Lee Ye Ji
+    * Name : Lee Ye Ji
 
-  e-mail : yejile717@gmail.com
+    e-mail : yejile717@gmail.com
 
-  front-end : GUI -Make GUI 
+    front-end : GUI -Make GUI 
 
 * Name : Son Min Wook
 
