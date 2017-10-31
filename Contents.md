@@ -10,7 +10,7 @@
 ***
 #  _Intro_
     ### When user starts this application, he will see screen like this.
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%200.png)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/login.jpg?raw=true)
 ***
 > ** Sign up **
 
@@ -18,38 +18,31 @@
     When user clicks the sign up button,moving sign up page.
     User writes his informations and summits to server.
     Server checks informations whether to duplicate or not. If not duplicate, user success sign up.
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%200.1.png)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/join.jpg?raw=true)
 ***
-> ** Find ID, Password **
 
-    If user forgets ID or password, he go to find page and can find ID or password.
-    User enters informations, server finds matched data and shows to user. 
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%200.2.png)
-***
 > ** Log in **
     User enter correct ID and password, success log in and go to next page.
 ***
 #  _Main_
     When user log in this application, application shows pop up about event of application. (discount or 1+1 information 
     about stores that partnership with our program.)
-
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%200.3.png)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/event.jpg?raw=true)
 ***
     If user closes pop up, application shows main page.
 
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.png)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/main.jpg?raw=true)
 ***
-    Main page has 5 functions. // 지우고 싶네
+    Main page has 4 functions. 
     1. Find activities surrounded by Gachon univ ~ Dong Seoul College according to user's preference.
-    2. Matching mate according to activity preference and spare time.
-    3. Event(discount or 1+1 information about stores that partnership with our program.)
-    4. Information about application.
-    5. Quit.
+    2. Event(discount or 1+1 information about stores that partnership with our program.)
+    3. Information about application.
+    4. Quit.
 ***
 #  _fuction1)Find activities_
     User can see directory of activities in Find activity on spare time page. 
 
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.1.png)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/act.jpg?raw=true)
     This page has 3 directories. It's have directories too.
     1. Dessert
     * bread
@@ -62,7 +55,7 @@
     3. School event
     * School event (likes talk concert, free screening)
 
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.1.1.png)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/act2.jpg?raw=true)
 
     If user select subdirectory, select priority. (1.distance, 2.review rank, 3.price )
     If user select School event, gives information(location,time) about that event.
