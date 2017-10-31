@@ -43,15 +43,19 @@
     User can see directory of activities in Find activity on spare time page. 
 
 ![](https://github.com/whdrjs/spareGtime/blob/master/UI2/act.jpg?raw=true)
+    
     This page has 3 directories. It's have directories too.
+   
     1. Dessert
     * bread
     * ice cream
     * coffee
+   
     2. Entertainment
     * Computer game
     * Singing
     * Billiards
+   
     3. School event
     * School event (likes talk concert, free screening)
 
@@ -59,11 +63,10 @@
 
     If user select subdirectory, select priority. (1.distance, 2.review rank, 3.price )
     If user select School event, gives information(location,time) about that event.
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.1.1.1.png)
 
     Then application shows stores data getting from database.
 
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.1.1.1.1.png)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/act3.jpg?raw=true)
 
     User can select one of stores and see information (location, review rank) 
 
