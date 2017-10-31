@@ -16,25 +16,25 @@
 ***
 > **MEMBER INFORMATION**
 
-    * Name : Kim Jong Keon
+    - Name : Kim Jong Keon
 
     e-mail : jkeon72@gmail.com
   
     front-end : Event - Set client event
 
-    * Name : Lee Ye Ji
+    - Name : Lee Ye Ji
 
     e-mail : yejile717@gmail.com
 
     front-end : GUI -Make GUI 
 
-    * Name : Son Min Wook
+    - Name : Son Min Wook
 
     e-mail : desepticon@naver.com
 
     Back-end : DataBase - Direct database structure
 
-    * Name : Son Seng Beom
+    - Name : Son Seng Beom
   
     e-mail : asdfghjkkl11@naver.com
 
@@ -44,15 +44,15 @@
 ***
 > **Technology**
 
-  * Chatting Room
-   - Server perspective
-     - The server first calls socket () to open a socket to accept chat participants.
-     - Add a constraint. 
-       ex) If less than 4 users are accepted, the chat room will be deleted.
-     - When a random client makes a request to participate in a chat, it adds it to the chat participation list, and 
-       performs a function of broadcasting to clients participating in the chat.
-     - Print characters received from the user
-  - Client perspective
+    * Chatting Room
+      -Server perspective :
+      The server first calls socket () to open a socket to accept chat participants.
+      Add a constraint. 
+      ex) If less than 4 users are accepted, the chat room will be deleted.
+      When a random client makes a request to participate in a chat, it adds it to the chat participation list, and 
+      performs a function of broadcasting to clients participating in the chat.
+      Print characters received from the user
+     -Client perspective
      - create ID
      - Create a client socket
      - Connect to the specified address
