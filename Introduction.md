@@ -70,8 +70,8 @@
 
     * Database
     - Use the database to store 
-     - content
-     - event service
+    - content
+    - event service
     - Interacting with java and Mysql to store information
     - Use the priority queue to show the Top5 to the user according to priority
 
