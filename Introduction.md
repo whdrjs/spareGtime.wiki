@@ -70,7 +70,6 @@
 
     * Database
     - Use the database to store 
-     - member information 
      - content
      - event service
     - Interacting with java and Mysql to store information
