@@ -12,24 +12,12 @@
     ### When user starts this application, he will see screen like this.
 ![](https://github.com/whdrjs/spareGtime/blob/master/UI2/login.jpg?raw=true)
 ***
-> ** Sign up **
-
-    If user visits first, he has to sign up this application.
-    When user clicks the sign up button,moving sign up page.
-    User writes his informations and summits to server.
-    Server checks informations whether to duplicate or not. If not duplicate, user success sign up.
-![](https://github.com/whdrjs/spareGtime/blob/master/UI2/join.jpg?raw=true)
-***
 
 > ** Log in **
     User enter correct ID and password, success log in and go to next page.
 ***
 #  _Main_
-    When user log in this application, application shows pop up about event of application. (discount or 1+1 information 
-    about stores that partnership with our program.)
-![](https://github.com/whdrjs/spareGtime/blob/master/UI2/event.jpg?raw=true)
-***
-    If user closes pop up, application shows main page.
+    When user log in this application,  application shows main page.
 
 ![](https://github.com/whdrjs/spareGtime/blob/master/UI2/main.jpg?raw=true)
 ***
@@ -74,8 +62,6 @@
 
     If user clicks find mate button, go to find mate page.
 
-![](https://github.com/whdrjs/spareGtime/blob/master/UI2/find.jpg?raw=true)
-
     User can enter spare time and contents he want to do.
 
 ![](https://github.com/whdrjs/spareGtime/blob/master/UI2/spareTime.jpg?raw=true)
@@ -93,11 +79,6 @@
     Users can make appointment in that chatting room.
 
 ![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.2.2.png)
-
-    Chatting room has menu button to show list of users, and host manage other users or room name.
-
-
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.2.2.1.png)
 
 ***
 #  _fuction2)Find mate_
