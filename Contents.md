@@ -91,12 +91,6 @@
 
 ![](https://github.com/whdrjs/spareGtime/blob/master/UI2/event.jpg?raw=true)
 ***
-#  _fuction4)Information_
-    Show the information of this application. (version, makers, system informaion ...)
-
-![](https://github.com/whdrjs/spareGtime/blob/master/UI2/information.jpg?raw=true)
-
-***
-#  _fuction5)Quit_
+#  _fuction4)Quit_
     Quit the application if user want.
 ***
