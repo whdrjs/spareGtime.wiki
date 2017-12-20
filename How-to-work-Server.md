@@ -22,9 +22,12 @@ Chat server make users can chat each other.
 Table
 
 * category
+
    -It is a table that contains information about the kind of contents.
 * contents
+
    -A table with information about stores and events.
 * roomlist
+
    -A table that contains information about the chat rooms that are created each time for each content.
 						
