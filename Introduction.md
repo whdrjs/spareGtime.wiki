@@ -67,6 +67,17 @@
      - Select the event type that corresponds to the event subject
      - Register the event
      - Implement a handler to handle the event
+    - Key function
+      1) Handle multiple JPanel in one JFrame
+         In UI.class, Only one frame exists. But it deal to many frame. But we make change() method. 
+         This method work remove previous panel. Add to new panel that user want.
+         Not only UI.class also listFrame and so on use this function.
+      2) Call a new frame when frame has completely different characteristic
+         listFrame and UI operate in completely different ways. So we divide to panels from frame and class.
+      3) Special condition, Ask to user directly
+         For example, Users want nearest store in list frame.
+         We show JCombobox that when user in. Also When user enters directly (not searching),
+         user sets that user want stores.
 
     * Database
     - Use the database to store 
