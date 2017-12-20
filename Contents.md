@@ -24,9 +24,9 @@
 ***
 #  _fuction1)Find activities_
     User can see directory of activities in Find activity on spare time page. 
+
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/findactivity.png?raw=true)
 
-![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/desert.png?raw=true)
     
     This page has 3 directories. It's have directories too.
    
@@ -43,20 +43,24 @@
     3. School event
     * School event (likes talk concert, free screening)
 
-![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/backery.png?raw=true)
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/desert.png?raw=true)
 
-    If user select subdirectory, select priority. (1.distance, 2.review rank, 3.price )
+
+
+    If user select subdirectory, select priority. (1.distance, 2.review rank)
     If user select School event, gives information(location,time) about that event.
 
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/backery.png?raw=true)
+
     Then application shows stores data getting from database.
+    User can enter spare time and contents he want to do.
+ 
 
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/touslesjours.png?raw=true)
 
     User can select one of stores and see information (location, review rank) 
 
-    If user clicks find mate button, go to find mate page.
-
-    User can enter spare time and contents he want to do.
+   
 
     Then application find chatting room matched user's each conditions.
 
@@ -65,16 +69,16 @@
     and go to matching room selected by condition.
 
 
-
-    User can select and go into one chatting room.
-    Users can make appointment in that chatting room.
-
-
-
 ***
 #  _fuction2)Find mate_
     User can go to matching room directly in main page if click find mate button. 
+
+
+ If user clicks find mate button, go to find mate page.
+
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/findmate.png?raw=true)
+
+  Users can make appointment in that chatting room.
 
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/chatroom.png?raw=true)
 
