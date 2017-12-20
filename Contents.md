@@ -61,7 +61,6 @@
     User can enter spare time and contents he want to do.
 
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/chatroom.png?raw=true)
-![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/conversation.png?raw=true)
 
     Then application find chatting room matched user's each conditions.
 
@@ -79,6 +78,7 @@
 ***
 #  _fuction2)Find mate_
     User can go to matching room directly in main page if click find mate button. 
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/conversation.png?raw=true)
 
 ***
 #  _fuction3)Event_
