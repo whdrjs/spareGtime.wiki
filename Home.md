@@ -4,7 +4,7 @@
 
 ![My Unicorn](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/HOME_img.png?raw=true)
 
-### This wiki has 2 pages
-* contents
-* introduction
-
+### This wiki has 3 pages
+* Contents
+* Introduction
+* How to work server
