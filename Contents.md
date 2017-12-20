@@ -53,12 +53,12 @@
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/backery.png?raw=true)
 
     Then application shows stores data getting from database.
-    User can enter spare time and contents he want to do.
  
 
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/touslesjours.png?raw=true)
 
     User can select one of stores and see information (location, review rank) 
+    User can enter spare time and contents he want to do.
 
    
 
