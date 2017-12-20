@@ -42,13 +42,13 @@
    
     3. School event
     * School event (likes talk concert, free screening)
+      If user select School event, gives information(location,time) about that event.
 
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/desert.png?raw=true)
 
 
 
     If user select subdirectory, select priority. (1.distance, 2.review rank)
-    If user select School event, gives information(location,time) about that event.
 
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/backery.png?raw=true)
 
