@@ -25,7 +25,7 @@ Table
 * category
 
    -It is a table that contains information about the kind of contents.
-![](https://github.com/whdrjs/gcfriend/blob/master/wiki_image/category_img.png)
+![](https://github.com/whdrjs/gcfriend/blob/master/wiki_image/category.png)
 
 * contents
 
