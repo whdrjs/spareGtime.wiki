@@ -8,11 +8,10 @@
       to select the store.
       
 ***
-    ### When user starts this application, he will see screen like this.
-![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/firstscreen.png?raw=true)
+   
 ***
 #  _Main_
-  ### When user starts this application, he will see screen like this.
+   When user starts this application, he will see screen like this.
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/firstscreen.png?raw=true)
   
 
