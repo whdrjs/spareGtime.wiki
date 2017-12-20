@@ -2,7 +2,7 @@
     
    ##  Help Gachon students to make good use of spare time!
 
-![](https://github.com/whdrjs/gcfriend/blob/master/activity_sparetime.png)
+![](https://github.com/whdrjs/gcfriend/blob/master/wiki_image/activity_sparetime.png)
 ***
 ##  KEY FEATURES(ADVANTAGES)
          
@@ -85,6 +85,6 @@
 
 ## TIMELINE
 
-![](https://raw.githubusercontent.com/whdrjs/gcfriend/309e0557400e4f3a5096d36bfc9d6c1fbd6b63a6/TimeLine_1.png)
+![](https://github.com/whdrjs/gcfriend/blob/master/wiki_image/TimeLine_1.png)
 
 ***
