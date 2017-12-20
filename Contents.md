@@ -79,6 +79,3 @@ User can select one of stores and see information (location, review rank)
     Show pop up the information that user first seen after log in.
 
 ***
-#  _fuction4)Quit_
-    Quit the application if user want.
-***
