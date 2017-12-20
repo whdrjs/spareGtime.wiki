@@ -84,12 +84,10 @@
 #  _fuction2)Find mate_
     User can go to matching room directly in main page if click find mate button. 
 
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.2.png)
 ***
 #  _fuction3)Event_
     Show pop up the information that user first seen after log in.
 
-![](https://github.com/whdrjs/spareGtime/blob/master/UI2/event.jpg?raw=true)
 ***
 #  _fuction4)Quit_
     Quit the application if user want.
