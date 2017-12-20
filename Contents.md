@@ -19,7 +19,7 @@
     Main page has 4 functions. 
     1. Find activities surrounded by Gachon univ ~ Dong Seoul College according to user's preference.
     2. Event(discount or 1+1 information about stores that partnership with our program.)
-    3. Information about application.
+    3.  If user clicks find mate button, go to find mate page.
     4. Quit.
 ***
 #  _fuction1)Find activities_
@@ -60,31 +60,19 @@ User can select one of stores and see information (location, review rank)
 
     User can enter spare time and contents he want to do.
 
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/findmate.png?raw=true)
    
 
     Then application find chatting room matched user's each conditions.
-
-
-
     and go to matching room selected by condition.
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/chatroom.png?raw=true)
+ Users can make appointment in that chatting room.
 
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/conversation.png?raw=true)
 
 ***
 #  _fuction2)Find mate_
     User can go to matching room directly in main page if click find mate button. 
-
-
- If user clicks find mate button, go to find mate page.
-
-![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/findmate.png?raw=true)
-
-  Users can make appointment in that chatting room.
-
-![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/chatroom.png?raw=true)
-
-
-![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/conversation.png?raw=true)
-
 ***
 #  _fuction3)Event_
     Show pop up the information that user first seen after log in.
