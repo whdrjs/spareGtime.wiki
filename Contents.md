@@ -30,7 +30,7 @@
 #  _fuction1)Find activities_
     User can see directory of activities in Find activity on spare time page. 
 
-![](https://github.com/whdrjs/spareGtime/blob/master/UI2/act.jpg?raw=true)
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/desert.png?raw=true)
     
     This page has 3 directories. It's have directories too.
    
@@ -47,38 +47,38 @@
     3. School event
     * School event (likes talk concert, free screening)
 
-![](https://github.com/whdrjs/spareGtime/blob/master/UI2/act2.jpg?raw=true)
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/backery.png?raw=true)
 
     If user select subdirectory, select priority. (1.distance, 2.review rank, 3.price )
     If user select School event, gives information(location,time) about that event.
 
     Then application shows stores data getting from database.
 
-![](https://github.com/whdrjs/spareGtime/blob/master/UI2/act3.jpg?raw=true)
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/touslesjours.png?raw=true)
 
     User can select one of stores and see information (location, review rank) 
 
-![](https://github.com/whdrjs/spareGtime/blob/master/UI2/act4.jpg?raw=true)
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/findmate.png?raw=true)
 
     If user clicks find mate button, go to find mate page.
 
     User can enter spare time and contents he want to do.
 
-![](https://github.com/whdrjs/spareGtime/blob/master/UI2/spareTime.jpg?raw=true)
-![](https://github.com/whdrjs/spareGtime/blob/master/UI2/spareTime2.jpg?raw=true)
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/chatroom.png?raw=true)
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/conversation.png?raw=true)
 
     Then application find chatting room matched user's each conditions.
 
-![](https://github.com/whdrjs/spareGtime/blob/master/UI2/finding.jpg?raw=true)
+
 
     and go to matching room selected by condition.
 
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.2.1.png)
+
 
     User can select and go into one chatting room.
     Users can make appointment in that chatting room.
 
-![My Unicorn](https://github.com/whdrjs/gcfriend/blob/master/UI/UI%201.2.2.png)
+
 
 ***
 #  _fuction2)Find mate_
