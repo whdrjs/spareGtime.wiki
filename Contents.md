@@ -66,6 +66,7 @@ User can select one of stores and see information (location, review rank)
     Then application find chatting room matched user's each conditions.
     and go to matching room selected by condition.
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/chatroom.png?raw=true)
+
  Users can make appointment in that chatting room.
 
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/conversation.png?raw=true)
