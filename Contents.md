@@ -75,7 +75,7 @@ User can select one of stores and see information (location, review rank)
 #  _fuction2)Find mate_
     User can go to matching room directly in main page if click find mate button. 
 ***
-#  _fuction3)Event_
-    Show pop up the information that user first seen after log in.
-
+#  _fuction3)promotion_
+    Show pop up the information about promotion advertisements.
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/promotion.png?raw=true)
 ***
