@@ -1,4 +1,4 @@
-# Welcome our spare Gtime wiki! 
+# Welcome our SSG(share spareTime gachon) wiki! 
 
 ## Spare your time in Gachon!
 
