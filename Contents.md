@@ -54,13 +54,9 @@
 
     User can select one of stores and see information (location, review rank) 
 
-![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/findmate.png?raw=true)
-
     If user clicks find mate button, go to find mate page.
 
     User can enter spare time and contents he want to do.
-
-![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/chatroom.png?raw=true)
 
     Then application find chatting room matched user's each conditions.
 
@@ -78,6 +74,11 @@
 ***
 #  _fuction2)Find mate_
     User can go to matching room directly in main page if click find mate button. 
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/findmate.png?raw=true)
+
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/chatroom.png?raw=true)
+
+
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/conversation.png?raw=true)
 
 ***
