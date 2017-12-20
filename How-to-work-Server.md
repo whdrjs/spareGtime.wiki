@@ -25,6 +25,7 @@ Table
 * category
 
    -It is a table that contains information about the kind of contents.
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/category_img.png?raw=true)
 * contents
 
    -A table with information about stores and events.
