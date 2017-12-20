@@ -15,8 +15,9 @@ Case Roo
 Server find port number of chatting room.
 make chat server.
 ## Chat server
-Chat server make users can chat each other.
-
+Chat server make users can chat each other.Chat server get port number from main server, and open server using it.
+Chat server receive message from chat client and send message to all client in chatting room.
+Chat server provide whisper function to client. If client send message using whisper, chat server send message to that client.
 # Database
 
 Table
