@@ -47,6 +47,7 @@
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/desert.png?raw=true)
 
 
+User can select one of stores and see information (location, review rank) 
 
     If user select subdirectory, select priority. (1.distance, 2.review rank)
 
@@ -57,7 +58,6 @@
 
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/touslesjours.png?raw=true)
 
-    User can select one of stores and see information (location, review rank) 
     User can enter spare time and contents he want to do.
 
    
