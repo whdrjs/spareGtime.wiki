@@ -15,7 +15,6 @@
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/firstscreen.png?raw=true)
   
 
-![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/findactivity.png?raw=true)
 ***
     Main page has 4 functions. 
     1. Find activities surrounded by Gachon univ ~ Dong Seoul College according to user's preference.
@@ -25,6 +24,7 @@
 ***
 #  _fuction1)Find activities_
     User can see directory of activities in Find activity on spare time page. 
+![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/findactivity.png?raw=true)
 
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/desert.png?raw=true)
     
