@@ -72,10 +72,12 @@ User can select one of stores and see information (location, review rank)
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/conversation.png?raw=true)
 
 ***
-#  _fuction2)Find mate_
-    User can go to matching room directly in main page if click find mate button. 
-***
-#  _fuction3)promotion_
+
+#  _fuction2)promotion_
     Show pop up the information about promotion advertisements.
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/promotion.png?raw=true)
+***
+
+#  _fuction3)Find mate_
+    User can go to matching room directly in main page if click find mate button. 
 ***
