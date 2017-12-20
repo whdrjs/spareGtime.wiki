@@ -10,7 +10,7 @@
 ***
 #  _Intro_
     ### When user starts this application, he will see screen like this.
-![](https://github.com/whdrjs/spareGtime/blob/master/UI2/login.jpg?raw=true)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/firstscreen.jpg?raw=true)
 ***
 
 > ** Log in **
@@ -19,7 +19,7 @@
 #  _Main_
     When user log in this application,  application shows main page.
 
-![](https://github.com/whdrjs/spareGtime/blob/master/UI2/main.jpg?raw=true)
+![](https://github.com/whdrjs/spareGtime/blob/master/UI2/findactivity.jpg?raw=true)
 ***
     Main page has 4 functions. 
     1. Find activities surrounded by Gachon univ ~ Dong Seoul College according to user's preference.
