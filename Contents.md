@@ -13,8 +13,6 @@
 ![](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/firstscreen.png?raw=true)
 ***
 
-> ** Log in **
-    User enter correct ID and password, success log in and go to next page.
 ***
 #  _Main_
     When user log in this application,  application shows main page.
