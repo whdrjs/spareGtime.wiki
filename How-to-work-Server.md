@@ -25,12 +25,18 @@ Table
 * category
 
    -It is a table that contains information about the kind of contents.
+
 ![](https://github.com/whdrjs/gcfriend/blob/master/wiki_image/category.png)
 
 * contents
 
    -A table with information about stores and events.
+
+![](https://github.com/whdrjs/gcfriend/blob/master/wiki_image/contents.png)
+
 * roomlist
 
    -A table that contains information about the chat rooms that are created each time for each content.
+
+![](https://github.com/whdrjs/gcfriend/blob/master/wiki_image/roomlist.png)
 						
