@@ -1,4 +1,4 @@
-# Welcome our SSG(share spareTime gachon) wiki! 
+# Welcome our SSG wiki! 
 ![My Unicorn](https://github.com/whdrjs/spareGtime/blob/master/wiki_image/MainSSG.png?raw=true)
 
 ## Spare your time in Gachon!
